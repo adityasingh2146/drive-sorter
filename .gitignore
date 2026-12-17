@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# run output: these list your private file names
+sort_log.jsonl
+*.txt
